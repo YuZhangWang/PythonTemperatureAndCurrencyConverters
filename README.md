@@ -30,7 +30,7 @@
 | 原始目录 | `Python/12TemperatureAndCurrencyConverters` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonTemperatureAndCurrencyConverters`](https://github.com/YuZhangWang/PythonTemperatureAndCurrencyConverters) |
-| 配套博客 | [Temperature And Currency Converters](https://yuzhang.wang/project-python-temperature-and-currency-converters/) |
+| 配套博客 | [Temperature And Currency Converters](https://yuzhang.wang/312-python-temperature-and-currency-converters/) |
 
 ## 目录结构
 
@@ -129,7 +129,7 @@ Transformation()
 
 ## 相关文章
 
-- 博客文章：[Temperature And Currency Converters](https://yuzhang.wang/project-python-temperature-and-currency-converters/)
+- 博客文章：[Temperature And Currency Converters](https://yuzhang.wang/312-python-temperature-and-currency-converters/)
 - GitHub 仓库：[PythonTemperatureAndCurrencyConverters](https://github.com/YuZhangWang/PythonTemperatureAndCurrencyConverters)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
